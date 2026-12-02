@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiara Rosales M.</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Kiara Rosales Martinez" class="foto-perfil" />
+      <h1>Kiara Rosales M.</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Soy Kiara Rosales Martinez, pero me dicen de muchas maneras: Kiara, Kiki, Ki, Abril (Este es mi segundo nombre, no me gusta), y pato, este ultimo viene de mi papa y el gran dicho de "Ahi va un pato: cada paso, una cagada.". Digamos que eso deja en claro que era muy quilombera desde chiquita. Tengo 18 años y naci el 3 de noviembre de 2008. Soy escorpio, bastante terca con mis ideales y mis mejores amigas dicen que soy la personificacion del color rosa pastel, lo cual es un gran halago. Creo que soy ambivertida, distraida y cuando tengo energia soy bastante animada y chistosa (quiero creer), y cuando no tengo energia, tengo sueño. Lol.
+        </p>
+        <p>
+          Me gustan los videojuegos, Sanrio, el dreamcore, ver videos, dibujar (si me sale bien, si no, lo odio), armar outfits, el rosa pastel, My Melody, leer libros de romance, el té, los tacos de pollo, los lirios del valle, los abrazos (que si quiera recibir, los que no, no), los stickers, escuchar musica, bailar y dar saltitos. Seguramente me gustan mas cosas, pero mi mente es de pez y tiene limite de almacenamiento p/hora. No me gustan las arvejas, cualquier bicho que pique (especialmente las abejas), vestirme super simple (los ultimos dias de clase + los dias de gimnasia lo admito, me visto horriiible), procrastinar demasiado aunque lo siga haciendo porque no se puede evitar ya lol, que me griten feo, las telas que pican, y repito, entre otras cosas, pero tengo memoria de pez.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Like a taxi (Oh well) - Cece Natalie</li>
+        <li>Tate McRae, cualquier cancion. </li>
+        <li>El album Hades de Melanie Martinez</li>
+        <li>BLAME MYSELF - AJ Vitanza</li>
+        <li>Mencion honorifica: STEAL MY HEART - DAMAGE</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series que he mirado</h2>
+      <ol>
+        <li>My Melody & Kuromi</li>
+        <li>Glee</li>
+        <li>Los juegos del hambre: Amanecer en la cosecha</li>
+        <li>Wildwood: El bosque salvaje</li>
+        <li>Five nights at Freddy's</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2 style="color: #EFA3C4;">Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anectota.m4a" type="audio/mpeg" />
+      </audio>
+    </section>
+
+    <section class="momentos">
+            <h2>🌸~ Camino a la escuela ~🌸</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/momentos1.JPG" alt="Momento 1">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos2.JPG" alt="Momento 2">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos3.JPG" alt="Momento 3">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos4.JPG" alt="Momento 4">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos5.JPG" alt="Momento 5">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos6.JPG" alt="Momento 6">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos7.JPG" alt="Momento 7">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos8.JPG" alt="Momento 8">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos9.JPG" alt="Momento 9">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos10.JPG" alt="Momento 10">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos11.JPG" alt="Momento 11">
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'CicloB')">Ciclo Basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'CicloS')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Jardín</h3>
+    <p>No recuerdo mucho del jardin, solo se que solia tener una amiga llamada Ana, y siempre iba a su departamento despues de clases para merendar y jugar, y incluso me llego a regalar juguetes, entre ellos una casita de muñecos. Era una chiquilla muy sensible, y creo que lo sigo siendo. Tambien recuerdo que mi mama solia esperarme en la puerta del jardin, desde que entraba hasta que salia.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <section class="momentos">
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardin 1">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/jardin02.jpeg" alt="Foto Jardin 2">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/jardin03.jpeg" alt="Foto Jardin 3">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/jardin04.jpeg" alt="Foto Jardin 4">
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Primaria</h3>
+    <p>No tengo buenos recuerdos de la primaria, la verdad. Recuerdo haber tenido un amigo llamado Tobias y otro llamado Federico, y una amiga llamada Juana. Tambien recuerdo cuando jugando sin querer me cai de cara al piso y me parti el diente de en frente, quedo partido hasta hoy. Segun las amigas de mi hermana tambien, era muy callada cuando venian. Eso si que cambio, ahora con ellas soy un loro constante.</p>
+    <div class="galeria-etapa">
+      <section class="momentos">
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/primaria01.jpeg" alt="Foto Primaria 1">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/primaria02.jpeg" alt="Foto Primaria 2">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/primaria03.jpg" alt="Foto Primaria 3">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/primaria04.jpeg" alt="Foto Primaria 4">
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="CicloB" class="tab-content">
+    <h3>Ciclo Basico</h3>
+    <p>No hay mucho que comentar de esta etapa tampoco. Recuerdo que cuando las clases online todavia estaban, estaba mucho mas comoda en mi casa que llendo a la escuela. Cuando llegaron las burbujas no me queje mucho, pero si me daba flojera ir a la escuela. No cambio mucho eso, LOL. Era una loba solitaria, tenia el pelo MUY largo, tipo melena, y era medio emo, en procesos de ir al rosa (era mas de usar camisas y eso). Es MUY RARO verme emo, pero como dice el dicho: "Solo es una etapa, chat, ya me cure".</p>
+    <div class="galeria-etapa">
+      <section class="momentos">
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/ciclo01.jpg" alt="Foto Ciclo basico 1">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/ciclo02.jpg" alt="Foto Ciclo basico 2">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/ciclo03.jpg" alt="Foto Ciclo basico 3">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/ciclo04.jpg" alt="Foto Ciclo basico 4">
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="CicloS" class="tab-content">
+    <h3>Ciclo Superior</h3>
+    <p>La etapa mas loca de todas, la verdad. Conoci a un monton de gente increible, entre a la orientacion que adoro, y lo mas importante, me llevo a aquellos que quiero conmigo. Ademas que fue la etapa donde incorpore el rosa por completo, me saque MUY buenas fotos, y siento que me veo mejor la verdad. Definitivamente hubieron momentos malos, como siempre, pero fueron muchos menos, lo cual es muy bueno. Recordare esta etapa con cariño, no por las clases, si no por las personas que conoci en estos momentos, y que espero se queden conmigo para toda la vida. Siento que creci como persona, estudiante y amiga. Espero llevarme lo que aprendi en mi mente, corazon y alma. Y tambien me llevo, muy importante, el taller de teatro del que forme parte, que aunque tuve que salirme por temas de horarios, nunca me olvide de el.</p>
+    <div class="galeria-etapa">
+      <section class="momentos">
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/superior1.jpg" alt="Foto Ciclo superior 1">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior2.jpg" alt="Foto Ciclo superior 2">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior3.jpg" alt="Foto Ciclo superior 3">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior4.jpg" alt="Foto Ciclo superior 4">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior5.jpg" alt="Foto Ciclo superior 5">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior6.jpg" alt="Foto Ciclo superior 6">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior7.jpg" alt="Foto Ciclo superior 7">
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/superior8.jpg" alt="Foto Ciclo superior 8, todo es gracias a ellas, y a ellas va dedicado esto. <3">
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendi que todo mejora. No importa si estas mal, neutral, en lo mas bajo. Genuinamente, todo llega. Pense que me iba a ir peor cuando entre a Informatica, pero fueron practicamente los años mas aceptables que tuve en una institucion educativa, la verdad. Todo llega a su tiempo. No te rindas.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Obvio que si. Ademas que es la orientacion que queria, enseñaron cosas utiles en las materias especificas, lo cual es muy bueno. Diria que bueno, biologia y historia, meh, pero eso ya es mi opinion.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>No teman por las notas. Les va a ir mal. No es por ser mala, solo es la verdad. Les va a ir mal, porque estan aprendiendo. Dejense aprender.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué virtudes y qué debilidades le encontras al grupo?</button>
+        <div class="acordeon-contenido">
+          <p>De virtudes creo que somos un curso mas tranquilo a diferencia de los demás, los otros hacen mucho quilombo. Y de debilidades diria que estamos muy divididos como grupo. La mayoria de cursos se llevan bien entre todos, quiero creer, y pues nosostros, no. Asi que, eso. Por qué comparo con otros cursos, pues porque son debilidades y virtudes, considero que hay una cierta comparacion ahi.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>ESPERO que ya haciendo mi primer o segundo juego. Y ganando plata por lo que quiero hacer. Ya tengo idea de los juegos que quiero hacer, las historias que quiero contar y los mensajes que quiero transmitir, asi que, espero que no sea dificil. Solo hay que, hacer.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Nada ya me quiero ir de aqui. Mentira. A Liz. Y ya, QUIERO SALIR DE ESTA CARCEEEEL. Ah y el taller de teatro. Y a Papaleo. Y no se que mas. Me quiero ir. LOL. Disculpas, estoy emocionada con irme a la uni ya.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
